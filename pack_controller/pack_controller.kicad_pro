@@ -472,7 +472,6 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
-      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -520,8 +519,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -530,7 +529,6 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -653,7 +651,11 @@
         "uuid": "3b32f7bd-0d31-45f9-b629-5bcfd30884b0"
       }
     ],
+<<<<<<< HEAD
     "used_designators": "#PWR1-24,C1-20,FB1,IC1,Q1,Q3,R1-52,STD4NK100Z1,TH1-4,U1-2",
+=======
+    "used_designators": "",
+>>>>>>> 0d3a46acf20f86997a961acf5bba3be932e7fff5
     "variants": []
   },
   "sheets": [
