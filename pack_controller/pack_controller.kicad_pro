@@ -472,6 +472,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -519,8 +520,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -529,6 +530,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -651,11 +653,7 @@
         "uuid": "3b32f7bd-0d31-45f9-b629-5bcfd30884b0"
       }
     ],
-<<<<<<< HEAD
-    "used_designators": "#PWR1-24,C1-20,FB1,IC1,Q1,Q3,R1-52,STD4NK100Z1,TH1-4,U1-2",
-=======
-    "used_designators": "",
->>>>>>> 0d3a46acf20f86997a961acf5bba3be932e7fff5
+    "used_designators": "#PWR1-35,C1-29,C32-40,D5-6,FB1-5,IC1,Q1,Q3,R1-57,R60-72,STD4NK100Z1,T4,TH1-4,U1-6",
     "variants": []
   },
   "sheets": [
@@ -682,6 +680,14 @@
     [
       "887e9077-362c-4b7f-9fc5-dc1b3a59b796",
       "BPM Power Supply"
+    ],
+    [
+      "675dbd8d-28bd-49fd-be0b-07b3691cfbd2",
+      "BPM isoSPI"
+    ],
+    [
+      "524265e8-9d98-4b12-8b7a-21d1820ad42f",
+      "BPM Overcurrent"
     ]
   ],
   "text_variables": {},

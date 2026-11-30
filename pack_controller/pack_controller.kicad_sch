@@ -93,12 +93,11 @@
 	)
 	(sheet
 		(at 201.93 72.39)
-		(size 35.56 29.21)
+		(size 35.56 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -119,7 +118,7 @@
 			)
 		)
 		(property "Sheetfile" "bpm.kicad_sch"
-			(at 201.93 102.1846 0)
+			(at 201.676 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -127,6 +126,126 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BPM_A_N" bidirectional
+			(at 201.93 101.6 180)
+			(uuid "320eb8db-77fc-45ad-b020-dd6b6b1932cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BPM_A_P" bidirectional
+			(at 201.93 105.41 180)
+			(uuid "f3430bbc-4780-4595-a541-285d7858cab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BPM_B_N" bidirectional
+			(at 237.49 85.09 0)
+			(uuid "48cce713-9ce3-4fbf-8bd3-ceadca58323e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BPM_B_P" bidirectional
+			(at 237.49 88.9 0)
+			(uuid "d26b3b0c-888a-48d7-9252-08ba94372d24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LV_5V" input
+			(at 201.93 76.2 180)
+			(uuid "79f2be7b-2513-4cc7-b01f-793d1b1e335c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LV_GND" passive
+			(at 201.93 80.01 180)
+			(uuid "824260b7-466b-42fe-930e-9f2f2506d757")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HV1" input
+			(at 201.93 85.09 180)
+			(uuid "70283cbe-ded7-46eb-bce4-c2978cbe5b74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HV2" input
+			(at 201.93 88.9 180)
+			(uuid "2a4e54e1-cd41-4280-bfe3-ec9f3be0ad85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HV3" input
+			(at 201.93 92.71 180)
+			(uuid "bc48f719-b485-44c0-acc7-b14803f6b85a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HVISO" bidirectional
+			(at 201.93 96.52 180)
+			(uuid "1d8205c6-8bf8-4088-8d0d-822c3fef198d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LVOCA" input
+			(at 237.49 101.6 0)
+			(uuid "45164700-1c77-41a7-94bb-39bccf7883de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LVOCB" input
+			(at 237.49 105.41 0)
+			(uuid "33b94034-a450-4424-8415-c86dc6ba37fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

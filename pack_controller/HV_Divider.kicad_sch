@@ -734,7 +734,7 @@
 	)
 	(rectangle
 		(start 15.24 95.25)
-		(end 91.44 129.54)
+		(end 91.44 133.35)
 		(stroke
 			(width 0)
 			(type dash)
@@ -749,7 +749,7 @@
 		(end 91.44 92.71)
 		(stroke
 			(width 0)
-			(type default)
+			(type dash)
 		)
 		(fill
 			(type none)
@@ -761,7 +761,7 @@
 		(end 205.74 92.71)
 		(stroke
 			(width 0)
-			(type default)
+			(type dash)
 		)
 		(fill
 			(type none)
@@ -773,7 +773,7 @@
 		(end 149.86 92.71)
 		(stroke
 			(width 0)
-			(type default)
+			(type dash)
 		)
 		(fill
 			(type none)
@@ -785,7 +785,7 @@
 		(end 281.94 163.83)
 		(stroke
 			(width 0)
-			(type default)
+			(type dash)
 		)
 		(fill
 			(type none)
@@ -801,6 +801,16 @@
 			)
 		)
 		(uuid "138eb830-4998-4773-829e-0e8d9477911c")
+	)
+	(text "Isolation Resistance Measurement"
+		(exclude_from_sim no)
+		(at 233.934 18.034 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+		)
+		(uuid "3d446c3b-0071-4e5d-89e0-062c20273893")
 	)
 	(text "Control/ reference"
 		(exclude_from_sim no)
@@ -824,13 +834,33 @@
 	)
 	(text "Hierarchical Sheet Connections"
 		(exclude_from_sim no)
-		(at 31.242 97.79 0)
+		(at 37.846 98.044 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.778 1.778)
 			)
 		)
 		(uuid "98c33cee-958a-4e73-bd6c-cb1e554ce146")
+	)
+	(text "HV3 Voltage Measurement"
+		(exclude_from_sim no)
+		(at 173.228 18.034 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+		)
+		(uuid "d4e78cad-52cb-4131-ad28-43ccce9f9f17")
+	)
+	(text "HV2 Voltage Measurement"
+		(exclude_from_sim no)
+		(at 114.554 18.034 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+		)
+		(uuid "d9dbce96-4390-4588-9238-8a5ff2bd2a57")
 	)
 	(text "HV inputs"
 		(exclude_from_sim no)
@@ -841,6 +871,16 @@
 			)
 		)
 		(uuid "def05b36-9689-40aa-9c21-462371f10a21")
+	)
+	(text "Battery Pack Voltage Measurement"
+		(exclude_from_sim no)
+		(at 40.386 18.034 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+		)
+		(uuid "fa09d344-65ca-42b6-aa71-6babf50dfc7f")
 	)
 	(junction
 		(at 257.81 87.63)
@@ -986,7 +1026,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 114.3) (xy 55.88 114.3)
+			(xy 52.07 115.57) (xy 54.61 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1136,7 +1176,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 110.49) (xy 34.29 110.49)
+			(xy 30.48 111.76) (xy 33.02 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1276,7 +1316,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 118.11) (xy 77.47 118.11)
+			(xy 73.66 119.38) (xy 76.2 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1306,7 +1346,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 106.68) (xy 55.88 106.68)
+			(xy 52.07 107.95) (xy 54.61 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1326,7 +1366,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 110.49) (xy 77.47 110.49)
+			(xy 73.66 111.76) (xy 76.2 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1386,7 +1426,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 110.49) (xy 55.88 110.49)
+			(xy 52.07 111.76) (xy 54.61 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1456,7 +1496,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 114.3) (xy 77.47 114.3)
+			(xy 73.66 115.57) (xy 76.2 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1506,7 +1546,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 118.11) (xy 34.29 118.11)
+			(xy 30.48 119.38) (xy 33.02 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1556,7 +1596,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 106.68) (xy 77.47 106.68)
+			(xy 73.66 107.95) (xy 76.2 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1586,7 +1626,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 106.68) (xy 34.29 106.68)
+			(xy 30.48 107.95) (xy 33.02 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1776,7 +1816,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 118.11) (xy 55.88 118.11)
+			(xy 52.07 119.38) (xy 54.61 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1786,7 +1826,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 114.3) (xy 34.29 114.3)
+			(xy 30.48 115.57) (xy 33.02 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1866,7 +1906,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 121.92) (xy 77.47 121.92)
+			(xy 73.66 123.19) (xy 76.2 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1885,7 +1925,7 @@
 		(uuid "fbc3ad83-a992-4d45-9c48-4051b6e569cf")
 	)
 	(label "VREF1P25"
-		(at 55.88 106.68 0)
+		(at 54.61 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1895,7 +1935,7 @@
 		(uuid "0626f2a8-61b6-4de2-8e1c-54c6b66a77c6")
 	)
 	(label "VBAT2"
-		(at 77.47 110.49 0)
+		(at 76.2 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1905,7 +1945,7 @@
 		(uuid "073c3c34-662d-4763-a16f-c67387b6c17c")
 	)
 	(label "ISO_EN"
-		(at 55.88 114.3 0)
+		(at 54.61 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1925,7 +1965,7 @@
 		(uuid "154a9ca7-2832-4fbb-8ea7-7514dcfbbf8d")
 	)
 	(label "HV2"
-		(at 34.29 110.49 0)
+		(at 33.02 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1935,7 +1975,7 @@
 		(uuid "2a74e40e-516a-4362-8437-cd3d26126995")
 	)
 	(label "HV3"
-		(at 34.29 114.3 0)
+		(at 33.02 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1995,7 +2035,7 @@
 		(uuid "63a1a5e3-db35-47cf-aa01-46f325eedbc4")
 	)
 	(label "ISO_SW"
-		(at 55.88 118.11 0)
+		(at 54.61 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2025,7 +2065,7 @@
 		(uuid "70d148f4-fe08-4710-8aae-246731be120c")
 	)
 	(label "HV1_EN"
-		(at 55.88 110.49 0)
+		(at 54.61 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2035,7 +2075,7 @@
 		(uuid "872c76a4-3e1d-4077-9982-c6ae2a85ed20")
 	)
 	(label "HV1"
-		(at 34.29 106.68 0)
+		(at 33.02 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2045,7 +2085,7 @@
 		(uuid "94a0f2be-1212-4e5d-81c9-c9bc346732d2")
 	)
 	(label "HVISO"
-		(at 34.29 118.11 0)
+		(at 33.02 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2065,7 +2105,7 @@
 		(uuid "a071e441-2e11-4419-b355-e53fd5ce340d")
 	)
 	(label "V3"
-		(at 77.47 121.92 0)
+		(at 76.2 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2095,7 +2135,7 @@
 		(uuid "b65ec122-369b-4480-9f5e-db20c5ebeee1")
 	)
 	(label "V1"
-		(at 77.47 114.3 0)
+		(at 76.2 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2135,7 +2175,7 @@
 		(uuid "d3c7b368-a752-4743-a294-337776694250")
 	)
 	(label "VBAT1"
-		(at 77.47 106.68 0)
+		(at 76.2 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2165,7 +2205,7 @@
 		(uuid "fb006685-f686-4089-8186-d578a45ac5e0")
 	)
 	(label "V2"
-		(at 77.47 118.11 0)
+		(at 76.2 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2176,7 +2216,7 @@
 	)
 	(hierarchical_label "HV2"
 		(shape input)
-		(at 31.75 110.49 180)
+		(at 30.48 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2187,7 +2227,7 @@
 	)
 	(hierarchical_label "VREF1P25"
 		(shape input)
-		(at 53.34 106.68 180)
+		(at 52.07 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2198,7 +2238,7 @@
 	)
 	(hierarchical_label "VBAT2"
 		(shape output)
-		(at 74.93 110.49 180)
+		(at 73.66 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2209,7 +2249,7 @@
 	)
 	(hierarchical_label "HV3"
 		(shape input)
-		(at 31.75 114.3 180)
+		(at 30.48 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2220,7 +2260,7 @@
 	)
 	(hierarchical_label "HV1"
 		(shape input)
-		(at 31.75 106.68 180)
+		(at 30.48 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2231,7 +2271,7 @@
 	)
 	(hierarchical_label "V1"
 		(shape output)
-		(at 74.93 114.3 180)
+		(at 73.66 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2242,7 +2282,7 @@
 	)
 	(hierarchical_label "HVISO"
 		(shape bidirectional)
-		(at 31.75 118.11 180)
+		(at 30.48 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2253,7 +2293,7 @@
 	)
 	(hierarchical_label "ISO_SW"
 		(shape input)
-		(at 53.34 118.11 180)
+		(at 52.07 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2264,7 +2304,7 @@
 	)
 	(hierarchical_label "V3"
 		(shape output)
-		(at 74.93 121.92 180)
+		(at 73.66 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2275,7 +2315,7 @@
 	)
 	(hierarchical_label "VBAT1"
 		(shape output)
-		(at 74.93 106.68 180)
+		(at 73.66 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2286,7 +2326,7 @@
 	)
 	(hierarchical_label "V2"
 		(shape output)
-		(at 74.93 118.11 180)
+		(at 73.66 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2297,7 +2337,7 @@
 	)
 	(hierarchical_label "ISO_EN"
 		(shape input)
-		(at 53.34 114.3 180)
+		(at 52.07 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2308,7 +2348,7 @@
 	)
 	(hierarchical_label "HV1_EN"
 		(shape input)
-		(at 53.34 110.49 180)
+		(at 52.07 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3940,10 +3980,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "360a722e-740c-4328-a18b-4ec3b2cb5263")
+			(uuid "360a722e-740c-4328-a18b-4ec3b2cb5264")
 		)
 		(pin "1"
-			(uuid "b7782e81-bfb5-4028-8a4e-0391d29e0ed9")
+			(uuid "b7782e81-bfb5-4028-8a4e-0391d29e0eda")
 		)
 		(instances
 			(project "pack_controller"
@@ -5158,10 +5198,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5dfba2a7-523e-4862-8a97-02ee1675b998")
+			(uuid "5dfba2a7-523e-4862-8a97-02ee1675b999")
 		)
 		(pin "2"
-			(uuid "ab935773-ebb8-4e2a-bb19-9efc84b0a788")
+			(uuid "ab935773-ebb8-4e2a-bb19-9efc84b0a789")
 		)
 		(instances
 			(project "pack_controller"
@@ -5645,10 +5685,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bde9c4bb-cb27-4a33-b4fc-b5fa285cb569")
+			(uuid "bde9c4bb-cb27-4a33-b4fc-b5fa285cb56a")
 		)
 		(pin "2"
-			(uuid "a37c409f-63f8-46a1-8f32-9c0e1ad9d855")
+			(uuid "a37c409f-63f8-46a1-8f32-9c0e1ad9d856")
 		)
 		(instances
 			(project "pack_controller"
@@ -5727,10 +5767,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bde9c4bb-cb27-4a33-b4fc-b5fa285cb569")
+			(uuid "bde9c4bb-cb27-4a33-b4fc-b5fa285cb56b")
 		)
 		(pin "2"
-			(uuid "a37c409f-63f8-46a1-8f32-9c0e1ad9d855")
+			(uuid "a37c409f-63f8-46a1-8f32-9c0e1ad9d857")
 		)
 		(instances
 			(project "pack_controller"
