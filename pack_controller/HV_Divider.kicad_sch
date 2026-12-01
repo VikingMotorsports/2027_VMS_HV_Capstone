@@ -792,6 +792,17 @@
 		)
 		(uuid "fa85796a-2633-442d-ab65-47713c413d66")
 	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 131.318 82.804 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "02ebd813-2f21-4e45-9ffa-08dbb74def9d")
+	)
 	(text "Connects to chassis GND via external switch"
 		(exclude_from_sim no)
 		(at 234.442 86.868 0)
@@ -802,6 +813,16 @@
 		)
 		(uuid "138eb830-4998-4773-829e-0e8d9477911c")
 	)
+	(text "unless we decide to measure bus voltage (inverter side)"
+		(exclude_from_sim no)
+		(at 124.46 89.408 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "13b0666f-a411-4086-aec7-6ec03dbe5e3b")
+	)
 	(text "Isolation Resistance Measurement"
 		(exclude_from_sim no)
 		(at 233.934 18.034 0)
@@ -811,6 +832,27 @@
 			)
 		)
 		(uuid "3d446c3b-0071-4e5d-89e0-062c20273893")
+	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 225.044 100.584 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "4fbabe0e-916e-4c0f-baac-ccf1f4a6b38d")
+	)
+	(text " we already have IMD from SAE"
+		(exclude_from_sim no)
+		(at 232.156 104.902 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+		)
+		(uuid "70092d18-2eaa-4a43-9b41-874452429295")
 	)
 	(text "Control/ reference"
 		(exclude_from_sim no)
@@ -841,6 +883,17 @@
 			)
 		)
 		(uuid "98c33cee-958a-4e73-bd6c-cb1e554ce146")
+	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 191.77 82.296 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "b0dd7811-6530-4a5a-afc4-3859bc4a18a2")
 	)
 	(text "HV3 Voltage Measurement"
 		(exclude_from_sim no)

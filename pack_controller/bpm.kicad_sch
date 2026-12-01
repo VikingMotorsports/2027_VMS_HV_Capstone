@@ -2361,6 +2361,17 @@
 		)
 		(uuid "f81b32d3-7aec-449c-a5aa-64caa389801a")
 	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 261.366 122.428 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "124a3f21-06e4-446d-b05e-428d0022684f")
+	)
 	(text "to pin 9"
 		(exclude_from_sim no)
 		(at 53.086 146.558 0)
@@ -2421,6 +2432,17 @@
 		)
 		(uuid "52715f42-817c-4eb6-8382-d3dcac8b1695")
 	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 261.112 46.482 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "66bbb503-c2c2-4a1a-ad82-686654b571f7")
+	)
 	(text "Power and Reference Bypass Capacitors"
 		(exclude_from_sim no)
 		(at 151.892 104.394 0)
@@ -2430,6 +2452,17 @@
 			)
 		)
 		(uuid "6de787e7-511d-43f0-9393-214a97b319c6")
+	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 262.128 71.882 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "708fc4b2-a101-47a4-af77-6bb33bea3b77")
 	)
 	(text "Board Temperature Measurement"
 		(exclude_from_sim no)
@@ -2512,6 +2545,17 @@
 		)
 		(uuid "afca8f52-d78e-40e3-a197-43a6860c23ac")
 	)
+	(text "Value needed"
+		(exclude_from_sim no)
+		(at 156.21 152.4 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "b247a6c4-bbcf-4d59-907b-448ebfd4ac1a")
+	)
 	(text "to pin 8"
 		(exclude_from_sim no)
 		(at 53.086 128.778 0)
@@ -2541,6 +2585,17 @@
 			)
 		)
 		(uuid "d23a9cbd-f74d-48eb-9d64-47b46900e402")
+	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 262.382 97.79 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "dc96eb5a-2cf4-4a70-aa09-ca8160caac70")
 	)
 	(text "Current Sense Shunt Channel 3"
 		(exclude_from_sim no)

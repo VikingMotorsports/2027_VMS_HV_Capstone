@@ -1383,6 +1383,17 @@
 		)
 		(uuid "14c338f5-60d1-42e4-8e25-164b46bd638b")
 	)
+	(text "REMOVE"
+		(exclude_from_sim no)
+		(at 229.616 46.228 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "455e7434-de76-46f7-a81e-a57f23726f5c")
+	)
 	(text "isoSPI Port B"
 		(exclude_from_sim no)
 		(at 26.924 112.014 0)

@@ -1494,10 +1494,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "81a1554f-494b-4420-b082-be71ad5fd0ee")
+			(uuid "81a1554f-494b-4420-b082-be71ad5fd0ef")
 		)
 		(pin "1"
-			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618316")
+			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618317")
 		)
 		(instances
 			(project "pack_controller"
@@ -1576,10 +1576,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "81a1554f-494b-4420-b082-be71ad5fd0ee")
+			(uuid "81a1554f-494b-4420-b082-be71ad5fd0f0")
 		)
 		(pin "1"
-			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618316")
+			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618318")
 		)
 		(instances
 			(project "pack_controller"
@@ -1658,10 +1658,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "81a1554f-494b-4420-b082-be71ad5fd0ee")
+			(uuid "81a1554f-494b-4420-b082-be71ad5fd0f1")
 		)
 		(pin "1"
-			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618316")
+			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618319")
 		)
 		(instances
 			(project "pack_controller"
@@ -1740,10 +1740,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "81a1554f-494b-4420-b082-be71ad5fd0ee")
+			(uuid "81a1554f-494b-4420-b082-be71ad5fd0f2")
 		)
 		(pin "1"
-			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618316")
+			(uuid "722c80d3-5c93-4606-b3d7-bb6ea261831a")
 		)
 		(instances
 			(project "pack_controller"
@@ -2003,10 +2003,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "81a1554f-494b-4420-b082-be71ad5fd0ee")
+			(uuid "81a1554f-494b-4420-b082-be71ad5fd0f3")
 		)
 		(pin "1"
-			(uuid "722c80d3-5c93-4606-b3d7-bb6ea2618316")
+			(uuid "722c80d3-5c93-4606-b3d7-bb6ea261831b")
 		)
 		(instances
 			(project "pack_controller"

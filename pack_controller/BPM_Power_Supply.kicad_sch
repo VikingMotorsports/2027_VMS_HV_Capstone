@@ -1934,6 +1934,17 @@
 		)
 		(uuid "8fa81915-f147-4361-a490-dcd359d5d16b")
 	)
+	(text "GND symbol needed"
+		(exclude_from_sim no)
+		(at 207.01 150.114 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "b7f18c35-ab1d-4314-9838-8680791d05c2")
+	)
 	(text "Hierarchal Sheet Connections"
 		(exclude_from_sim no)
 		(at 223.52 23.876 0)
@@ -1953,6 +1964,17 @@
 			)
 		)
 		(uuid "e473276f-2af4-45ae-bac3-eb800e3c0f57")
+	)
+	(text "GND symbol?"
+		(exclude_from_sim no)
+		(at 122.428 166.878 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(color 255 13 0 1)
+			)
+		)
+		(uuid "ec8edd20-5fd9-4150-9b52-e0637c717740")
 	)
 	(junction
 		(at 102.87 100.33)
